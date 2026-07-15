@@ -1,0 +1,151 @@
+{
+  "convergence": {
+    "converged":false,
+    "maximum_fpp_deviation":1.44922301553208e-06,
+    "maximum_normalized_weight":0.00590439728242044,
+    "minimum_raw_weight_ess":208.09329986980023,
+    "minimum_scenario_effective_samples":0.0,
+    "minimum_seed_effective_samples":302.5543780452264,
+    "sampler":"stratified_importance",
+    "samples_per_scenario_per_seed":2000,
+    "scenario_seed_max_relative_deviation":3.1439744327358334,
+    "seeds": [101, 211, 307, 401 ]
+  },
+  "evidence_policy":"evidence_policy(exclude([]))",
+  "fpp": {"maximum":2.099658039388149e-06,"mean":6.504350238560689e-07,"minimum":6.91876915976883e-08},
+  "input_hashes": {
+    "mist": {
+      "file":"corpus/mist/kepler_10_b_mist_v1.2.iso.cmd",
+      "sha256":"bdd8973a14106ad18b5fd5b7f966d647bf2ec0f3a3fd76ec91b577d4361d1f40"
+    },
+    "trilegal": {
+      "file":"corpus/trilegal/kepler_10_b_trilegal_1.7.dat",
+      "sha256":"cb43bff63f348e197e576b70078eaeee509e075753cce3043693c221d01d20da"
+    }
+  },
+  "interpretation":"Research-preview FPP; not a statistical validation certificate.",
+  "model_boundaries": [
+    "synthetic_ingress_secondary_centroid_evidence",
+    "no_raw_light_curve_posterior",
+    "no_target_nearby_source_catalog",
+    "diagonal_gaussian_kde_approximation",
+    "declared_uncalibrated_binary_and_planet_demographics",
+    "mist_nearest_grid_mapping_for_companions",
+    "one_pinned_trilegal_field_realization",
+    "field_companions_use_target_mist_isochrone",
+    "research_preview_importance_proposal",
+    "importance_weight_degeneracy_gate_required"
+  ],
+  "planet_evidence_factor":606686049.8657522,
+  "population_manifest":"population-summary-stratified_importance.json",
+  "scenarios": [
+    {
+      "appropriate_fraction_mean":1.0,
+      "effective_samples_mean":302.22255200010727,
+      "evidence_maximum":23.912085334196576,
+      "evidence_mean":23.29058901088946,
+      "evidence_minimum":21.84461017480546,
+      "importance_weights": {
+	"coefficient_of_variation_mean":1.017751420214518,
+	"maximum_normalized_weight":0.0015253803609738986,
+	"raw_weight_ess_mean":982.4130730286837
+      },
+      "likelihood_mean":78.15245490106125,
+      "population": {
+	"generator":"exoproof_population_v2",
+	"sampler":"stratified_importance",
+	"samples_per_seed":2000,
+	"seeds": [101, 211, 307, 401 ]
+      },
+      "prior_mean":0.298014686658694,
+      "scenario":"transiting_planet"
+    },
+    {
+      "appropriate_fraction_mean":0.0,
+      "effective_samples_mean":0.0,
+      "evidence_maximum":0.0,
+      "evidence_mean":0.0,
+      "evidence_minimum":0.0,
+      "importance_weights": {
+	"coefficient_of_variation_mean":1.2548600921090136,
+	"maximum_normalized_weight":0.0020518930368016958,
+	"raw_weight_ess_mean":776.8330891877387
+      },
+      "likelihood_mean":0.0,
+      "population": {
+	"generator":"exoproof_population_v2",
+	"sampler":"stratified_importance",
+	"samples_per_seed":2000,
+	"seeds": [101, 211, 307, 401 ]
+      },
+      "prior_mean":0.0,
+      "scenario":"target_eclipsing_binary"
+    },
+    {
+      "appropriate_fraction_mean":0.0,
+      "effective_samples_mean":0.0,
+      "evidence_maximum":0.0,
+      "evidence_mean":0.0,
+      "evidence_minimum":0.0,
+      "importance_weights": {
+	"coefficient_of_variation_mean":1.8478861126939767,
+	"maximum_normalized_weight":0.00423011213061594,
+	"raw_weight_ess_mean":453.06003702373044
+      },
+      "likelihood_mean":0.0,
+      "population": {
+	"generator":"exoproof_population_v2",
+	"sampler":"stratified_importance",
+	"samples_per_seed":2000,
+	"seeds": [101, 211, 307, 401 ]
+      },
+      "prior_mean":0.0,
+      "scenario":"hierarchical_eclipsing_binary"
+    },
+    {
+      "appropriate_fraction_mean":0.05015131549217183,
+      "effective_samples_mean":1.1439104902406318,
+      "evidence_maximum":5.17408111199727e-14,
+      "evidence_mean":3.2621804001248553e-14,
+      "evidence_minimum":7.57868423775846e-15,
+      "importance_weights": {
+	"coefficient_of_variation_mean":2.5472882446353045,
+	"maximum_normalized_weight":0.00590439728242044,
+	"raw_weight_ess_mean":267.07605751016354
+      },
+      "likelihood_mean":6.857497519357121e-08,
+      "population": {
+	"generator":"exoproof_population_v2",
+	"sampler":"stratified_importance",
+	"samples_per_seed":2000,
+	"seeds": [101, 211, 307, 401 ]
+      },
+      "prior_mean":5.000259237601219e-07,
+      "scenario":"background_eclipsing_binary"
+    },
+    {
+      "appropriate_fraction_mean":0.9081985386338278,
+      "effective_samples_mean":4.098432296094305,
+      "evidence_maximum":4.986583885255187e-07,
+      "evidence_mean":1.5340176068620796e-07,
+      "evidence_minimum":1.6367174991419946e-08,
+      "importance_weights": {
+	"coefficient_of_variation_mean":2.887563822240779,
+	"maximum_normalized_weight":0.005835616718077864,
+	"raw_weight_ess_mean":214.22097349973816
+      },
+      "likelihood_mean":0.002705162335202696,
+      "population": {
+	"generator":"exoproof_population_v2",
+	"sampler":"stratified_importance",
+	"samples_per_seed":2000,
+	"seeds": [101, 211, 307, 401 ]
+      },
+      "prior_mean":5.785544848881698e-05,
+      "scenario":"background_transiting_planet"
+    }
+  ],
+  "schema_version":"exoproof-validation-v2",
+  "status":"unresolved_model_boundary",
+  "target":"kepler_10_b"
+}

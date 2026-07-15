@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "pinned_at": "2026-07-14",
+  "archive": {
+    "name": "NASA Exoplanet Archive",
+    "table": "pscomppars",
+    "endpoint": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync",
+    "query": "select pl_name,disc_facility,pl_orbper,pl_orbpererr1,pl_orbpererr2,pl_trandep,pl_trandeperr1,pl_trandeperr2,pl_trandur,pl_trandurerr1,pl_trandurerr2,pl_rade,pl_radeerr1,pl_radeerr2,st_rad,st_raderr1,st_raderr2,st_mass,st_masserr1,st_masserr2 from pscomppars where pl_name in ('Kepler-10 b','WASP-12 b')",
+    "note": "pscomppars is a composite table; fields may originate in different references. ExoProof therefore treats the published radius as an oracle check, not an input constraint."
+  },
+  "targets": {
+    "kepler_10_b": {
+      "archive_fields": ["period", "transit_depth", "transit_duration", "stellar_radius", "stellar_mass", "reference_planet_radius"],
+      "scenario_fields": ["ingress_duration", "odd_even_significance", "secondary_eclipse_limit", "centroid_shift_limit", "contaminant_separation", "contaminant_delta_magnitude"]
+    },
+    "wasp_12_b": {
+      "archive_fields": ["period", "transit_depth", "transit_duration", "stellar_radius", "stellar_mass", "reference_planet_radius"],
+      "scenario_fields": ["ingress_duration", "odd_even_significance", "secondary_eclipse_limit"]
+    },
+    "synthetic_eb_1": {"synthetic": true},
+    "ambiguous_1": {"synthetic": true}
+  },
+  "scope_warning": "Scenario fields are regression fixtures, not claims about the named archive targets."
+}
+

@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "target": "kepler_10_b",
+  "pinned_at": "2026-07-14",
+  "archive_target_input": {
+    "service": "NASA Exoplanet Archive TAP",
+    "table": "pscomppars",
+    "endpoint": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync",
+    "fields": ["ra", "dec", "sy_kepmag", "st_age", "st_met", "sy_dist"],
+    "values": {
+      "ra_deg": 285.6792980,
+      "dec_deg": 50.2414842,
+      "kepler_mag": 10.961,
+      "age_gyr": 10.6000,
+      "metallicity_dex": -0.1500,
+      "distance_pc": 185.506
+    }
+  },
+  "mist": {
+    "service": "https://mist.science/iso_form.php",
+    "version": "1.2",
+    "mesa_revision": 7503,
+    "rotation_v_over_vcrit": 0.0,
+    "log10_age_years": 10.0253,
+    "metallicity_dex": -0.15,
+    "photometric_system": "UBVRIplus",
+    "phase_filter": "main sequence (phase 0)",
+    "file": "corpus/mist/kepler_10_b_mist_v1.2.iso.cmd",
+    "sha256": "bdd8973a14106ad18b5fd5b7f966d647bf2ec0f3a3fd76ec91b577d4361d1f40"
+  },
+  "trilegal": {
+    "service": "https://stev.oapd.inaf.it/cgi-bin/trilegal_1.7",
+    "version": "1.7",
+    "coordinates_icrs_deg": [285.6792980, 50.2414842],
+    "area_square_degrees": 0.1,
+    "limiting_kepler_mag": 21.0,
+    "extinction_av_infinity": 0.0378,
+    "imf": "Chabrier lognormal",
+    "internal_binaries": false,
+    "file": "corpus/trilegal/kepler_10_b_trilegal_1.7.dat",
+    "rows": 73,
+    "sha256": "cb43bff63f348e197e576b70078eaeee509e075753cce3043693c221d01d20da"
+  },
+  "declared_model_settings": {
+    "confusion_radius_arcsec": 2.0,
+    "specific_planet_occurrence": 0.01,
+    "binary_demographics": "Raghavan et al. (2010)-inspired declared approximation",
+    "planet_radius_demographics": "R^-2 from 0.5 to 20 Earth radii",
+    "samplers": {
+      "naive": "independent baseline with unit weights",
+      "stratified_importance": "explicit target/proposal weights for mass ratio, impact parameter, planet radius, and area-coordinate separation strata"
+    },
+    "weight_gates": {
+      "minimum_raw_weight_ess_fraction": 0.20,
+      "maximum_normalized_weight_share": 0.05
+    }
+  },
+  "scope_warning": "The population inputs are pinned, but the transit ingress, centroid, and secondary-eclipse constraints in the demo corpus are synthetic fixtures. Outputs must remain unresolved_model_boundary."
+}

@@ -1,0 +1,5 @@
+artifacts/generated/
+*.qlf
+*.log
+.DS_Store
+
