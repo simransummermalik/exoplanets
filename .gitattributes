@@ -1,0 +1,6 @@
+# Third-party astrophysical datasets, not source code
+corpus/mist/*.cmd linguist-vendored=true
+corpus/trilegal/*.dat linguist-vendored=true
+
+# Generated research outputs
+artifacts/** linguist-generated=true
