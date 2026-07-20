@@ -1,4 +1,4 @@
-# ExoProof
+# ExoProof Currently In Progress
 
 ExoProof audits exoplanet candidates against 5 astrophysical hypotheses. It
 uses interval arithmetic, generated stellar populations and checkable Prolog
